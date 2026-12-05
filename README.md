@@ -24,15 +24,15 @@ By the end of this learning journey, you will be able to:
 
 | Module | Topic | Focus |
 |---|---|---|
-| 01 | Client-Server Architecture | Networking, HTTP and request-response lifecycle |
-| 02 | Microservices Architecture | Architecture principles, components and design |
-| 03 | Microservice Communication | REST, gRPC, GraphQL, WebSockets and messaging |
-| 04 | REST API Fundamentals | API design, Python fundamentals and OpenAPI |
-| 05 | Building REST APIs | Python, FastAPI and CRUD operations |
-| 06 | Database Integration & API Testing | PostgreSQL, SQLAlchemy, authentication and Pytest |
-| 07 | Docker & AWS Deployment Models | Containerization, Lambda and cloud fundamentals |
-| 08 | AWS Infrastructure with CDK | IAM, AWS CLI, CDK and infrastructure deployment |
-| 09 | CI/CD Automation | GitHub Actions, automated testing and deployment |
+| 01 | [Client-Server Architecture](module-01-client-server/README.md) | Networking, HTTP and request-response lifecycle |
+| 02 | [Microservices Architecture](module-02-microservices/README.md) | Architecture principles, components and design |
+| 03 | [Microservice Communication](module-03-communication/README.md) | REST, gRPC, GraphQL, WebSockets and messaging |
+| 04 | [REST API Fundamentals](module-04-rest-fundamentals/README.md) | API design, Python fundamentals and OpenAPI |
+| 05 | [Building REST APIs](module-05-fastapi/README.md) | Python, FastAPI and CRUD operations |
+| 06 | [Database Integration & API Testing](module-06-database-testing/README.md) | PostgreSQL, SQLAlchemy, authentication and Pytest |
+| 07 | [Docker & AWS Deployment Models](module-07-docker-lambda/README.md) | Containerization, Lambda and cloud fundamentals |
+| 08 | [AWS Infrastructure with CDK](module-08-aws-cdk/README.md) | IAM, AWS CLI, CDK and infrastructure deployment |
+| 09 | [CI/CD Automation](module-09-github-actions/README.md) | GitHub Actions, automated testing and deployment |
 
 ## 🚀 Capstone Project: Employee Management Microservice
 
