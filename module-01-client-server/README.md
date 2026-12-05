@@ -1,31 +1,52 @@
-# Module 01: Client-Server Architecture
+# Module 01 – Client-Server Architecture
 
-Learn how clients and servers communicate, and build the networking foundation needed to understand APIs and distributed applications.
+## Overview
 
-## Learning Outcomes
+Before understanding microservices, it is important to understand how applications communicate with each other.
+
+This module introduces the fundamentals of software architecture, client-server communication, networking and HTTP.
+
+We will use real-world examples to understand how a user request travels from a client to a server and how the server responds.
+
+## Learning Objectives
 
 By the end of this module, you will be able to:
 
-- Explain the client-server model and compare two-tier and three-tier architectures.
-- Describe how DNS, IP addresses, ports, TCP, and UDP fit into network communication.
-- Explain the role of HTTP and HTTPS and identify common methods and status codes.
-- Trace the lifecycle of an HTTP request and response.
+- Understand software architecture fundamentals.
+- Explain client-server architecture.
+- Differentiate two-tier and three-tier architecture.
+- Understand networking fundamentals.
+- Explain TCP, UDP, HTTP and HTTPS.
+- Understand HTTP methods and status codes.
+- Describe the complete request-response lifecycle.
 
-## Topics
+## Lessons
 
-- Introduction to software architecture
-- Client-server architecture
-- Two-tier and three-tier architecture
-- Networking fundamentals: IP, DNS, ports, and protocols
-- TCP vs UDP
-- HTTP vs HTTPS
-- HTTP methods and status codes
-- HTTP request and response lifecycle
+| Lesson | Topic |
+|---|---|
+| 01 | Introduction to Software Architecture |
+| 02 | Client-Server Architecture |
+| 03 | Two-tier and Three-tier Architecture |
+| 04 | Networking Fundamentals |
+| 05 | HTTP and HTTPS |
+| 06 | HTTP Methods and Status Codes |
+| 07 | Request-Response Lifecycle |
 
-## Hands-On Practice
+## Practical Exercises
 
-Trace a browser request to a web service. Identify the hostname, resolved IP address, port, protocol, request method, response status, and key response headers.
+1. Explore client-server communication using a browser.
+2. Inspect HTTP requests and responses using Chrome DevTools.
+3. Execute API requests using Postman.
+4. Identify HTTP methods, status codes, headers and response bodies.
 
 ## Knowledge Check
 
-Add review questions and answers for this module as the lessons are developed.
+Complete the knowledge-check questions to validate your understanding of the module.
+
+## Expected Outcome
+
+You should be able to explain how a browser communicates with a backend application, how networking enables communication, and how HTTP facilitates request-response interactions.
+
+## Prerequisites
+
+No prior microservices experience is required.
